@@ -1,0 +1,5 @@
+jax
+diffrax
+matplotlib
+jupyter
+numpy
